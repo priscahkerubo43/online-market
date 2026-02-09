@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kenya Crafts Market - Handmade Treasures</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Cookie Consent Banner -->
+    <div id="cookie-banner" class="cookie-banner">
+        <p>This website uses cookies to enhance your experience. By continuing, you agree to our use of cookies in accordance with Kenya's Data Protection Act (2019).</p>
+        <button id="accept-cookies">Accept</button>
+        <button id="decline-cookies">Decline</button>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1><i class="fas fa-hands"></i> Kenya Crafts Market</h1>
+                <p class="tagline">Authentic Handmade Kenyan Crafts</p>
+            </div>
+            
+            <nav class="navbar">
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="products.html"><i class="fas fa-store"></i> Products</a></li>
+                    <li><a href="register.html"><i class="fas fa-user-plus"></i> Register</a></li>
+                    <li><a href="privacy.html"><i class="fas fa-shield-alt"></i> Privacy</a></li>
+                </ul>
+                
+                <div class="user-greeting">
+                    <span id="user-greeting-text"></span>
+                </div>
+                
+                <div class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Discover Authentic Kenyan Handicrafts</h2>
+                <p>Support local artisans and own a piece of Kenyan heritage</p>
+                <a href="products.html" class="btn-primary">Browse Collection</a>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Kenyan Crafts">
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <main class="container">
+        <section class="featured-products">
+            <h2><i class="fas fa-star"></i> Featured Crafts</h2>
+            <div class="products-grid" id="featured-products">
+                <!-- Products will be loaded via JavaScript -->
+            </div>
+        </section>
+
+        <!-- Categories -->
+        <section class="categories">
+            <h2><i class="fas fa-tags"></i> Shop by Category</h2>
+            <div class="category-grid">
+                <div class="category-card" onclick="window.location.href='products.html?category=wood'">
+                    <i class="fas fa-tree"></i>
+                    <h3>Wood Carvings</h3>
+                    <p>Traditional wooden sculptures</p>
+                </div>
+                <div class="category-card" onclick="window.location.href='products.html?category=bead'">
+                    <i class="fas fa-gem"></i>
+                    <h3>Beadwork</h3>
+                    <p>Colorful Maasai bead jewelry</p>
+                </div>
+                <div class="category-card" onclick="window.location.href='products.html?category=basket'">
+                    <i class="fas fa-shopping-basket"></i>
+                    <h3>Basketry</h3>
+                    <p>Handwoven sisal baskets</p>
+                </div>
+                <div class="category-card" onclick="window.location.href='products.html?category=textile'">
+                    <i class="fas fa-tshirt"></i>
+                    <h3>Textiles</h3>
+                    <p>Kanga and Kitenge fabrics</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ethical Promise -->
+        <section class="ethical-section">
+            <h2><i class="fas fa-heart"></i> Our Ethical Promise</h2>
+            <div class="ethical-grid">
+                <div class="ethical-card">
+                    <i class="fas fa-users"></i>
+                    <h3>Fair Trade</h3>
+                    <p>Artisans receive 70% of product price directly</p>
+                </div>
+                <div class="ethical-card">
+                    <i class="fas fa-leaf"></i>
+                    <h3>Sustainable</h3>
+                    <p>Eco-friendly materials and processes</p>
+                </div>
+                <div class="ethical-card">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Data Protected</h3>
+                    <p>Compliant with Kenya's Data Protection Act</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Kenya Crafts Market</h3>
+                    <p>Promoting Kenyan artisans since 2024</p>
+                    <p class="compliance">Compliant with Data Protection Act (2019)</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="register.html">Register</a></li>
+                        <li><a href="privacy.html">Privacy Notice</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-envelope"></i> info@kenyacrafts.co.ke</p>
+                    <p><i class="fas fa-phone"></i> +254 700 000 000</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Kenya Crafts Market. All rights reserved. | Compliant with Computer Misuse and Cybercrimes Act (2018)</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

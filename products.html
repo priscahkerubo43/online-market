@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - Kenya Crafts Market</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1><i class="fas fa-hands"></i> Kenya Crafts Market</h1>
+                <p class="tagline">Authentic Handmade Kenyan Crafts</p>
+            </div>
+            
+            <nav class="navbar">
+                <ul class="nav-links">
+                    <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="products.html" class="active"><i class="fas fa-store"></i> Products</a></li>
+                    <li><a href="register.html"><i class="fas fa-user-plus"></i> Register</a></li>
+                    <li><a href="privacy.html"><i class="fas fa-shield-alt"></i> Privacy</a></li>
+                </ul>
+                
+                <div class="user-greeting">
+                    <span id="user-greeting-text"></span>
+                </div>
+                
+                <div class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Products Main Content -->
+    <main class="container">
+        <div class="products-header">
+            <h1><i class="fas fa-store"></i> Our Craft Collection</h1>
+            <p>Discover unique handmade items from Kenyan artisans</p>
+        </div>
+
+        <!-- Search and Filter Section -->
+        <div class="filter-section">
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" id="search-input" placeholder="Search crafts by name or artisan...">
+                <button id="search-btn">Search</button>
+            </div>
+            
+            <div class="filter-options">
+                <div class="filter-group">
+                    <label for="category-filter"><i class="fas fa-filter"></i> Category:</label>
+                    <select id="category-filter">
+                        <option value="all">All Categories</option>
+                        <option value="wood">Wood Carvings</option>
+                        <option value="bead">Beadwork</option>
+                        <option value="basket">Basketry</option>
+                        <option value="textile">Textiles</option>
+                        <option value="pottery">Pottery</option>
+                    </select>
+                </div>
+                
+                <div class="filter-group">
+                    <label for="price-filter"><i class="fas fa-money-bill"></i> Price Range:</label>
+                    <select id="price-filter">
+                        <option value="all">All Prices</option>
+                        <option value="low">Under KES 1,000</option>
+                        <option value="medium">KES 1,000 - 5,000</option>
+                        <option value="high">Over KES 5,000</option>
+                    </select>
+                </div>
+                
+                <button id="reset-filters" class="btn-secondary">
+                    <i class="fas fa-redo"></i> Reset Filters
+                </button>
+            </div>
+        </div>
+
+        <!-- Products Grid -->
+        <div class="products-container">
+            <div class="products-grid" id="products-grid">
+                <!-- Products will be loaded via JavaScript -->
+            </div>
+            
+            <div id="no-products-message" class="no-products" style="display: none;">
+                <i class="fas fa-search"></i>
+                <h3>No products found</h3>
+                <p>Try adjusting your search or filter criteria</p>
+            </div>
+        </div>
+
+        <!-- Ethical Shopping Reminder -->
+        <div class="ethical-reminder">
+            <div class="ethical-icon">
+                <i class="fas fa-shield-alt"></i>
+            </div>
+            <div class="ethical-text">
+                <h3>Ethical Shopping Guaranteed</h3>
+                <p>Your personal data is protected under Kenya's Data Protection Act (2019). 
+                We never share customer information without explicit consent.</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Kenya Crafts Market</h3>
+                    <p>Promoting Kenyan artisans since 2024</p>
+                    <p class="compliance">Compliant with Data Protection Act (2019)</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="register.html">Register</a></li>
+                        <li><a href="privacy.html">Privacy Notice</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-envelope"></i> info@kenyacrafts.co.ke</p>
+                    <p><i class="fas fa-phone"></i> +254 700 000 000</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Kenya Crafts Market. All rights reserved. | Compliant with Computer Misuse and Cybercrimes Act (2018)</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="products.js"></script>
+</body>
+</html>
